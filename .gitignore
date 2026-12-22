@@ -41,3 +41,9 @@ target/
 
 ## Additional for IntelliJ
 out/
+
+# Playwright E2E workspace artifacts
+qa/**/node_modules/
+qa/**/playwright-report/
+qa/**/test-results/
+qa/**/.auth/
